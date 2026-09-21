@@ -2,3 +2,4 @@
 - pin the spread cap
 - note the tie break rule
 - explain why the fallback exists
+- pin the error envelope shape
