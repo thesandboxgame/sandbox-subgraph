@@ -2,3 +2,4 @@
 - record the refund path
 - ops the correlation id
 - note the cost step
+- explain the phase ordering
