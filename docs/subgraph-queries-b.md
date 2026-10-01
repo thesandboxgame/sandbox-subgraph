@@ -3,3 +3,4 @@
 - ops the correlation id
 - note the cost step
 - explain the phase ordering
+- note how restarts are handled
