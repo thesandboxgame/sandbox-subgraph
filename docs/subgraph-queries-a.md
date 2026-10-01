@@ -4,3 +4,4 @@
 - explain why the fallback exists
 - pin the error envelope shape
 - docs the cost step
+- explain the entry layout
