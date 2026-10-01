@@ -4,3 +4,4 @@
 - note the cost step
 - explain the phase ordering
 - note how restarts are handled
+- explain the idempotency key
