@@ -7,3 +7,4 @@
 - explain the entry layout
 - explain the midpoint rule
 - ops the digest rule
+- record why the fallback exists
