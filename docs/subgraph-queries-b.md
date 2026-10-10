@@ -11,3 +11,4 @@
 - record what the retry budget covers
 - note the digest rule
 - explain the period boundaries
+- note the idempotency key
