@@ -10,3 +10,4 @@
 - record why the fallback exists
 - record the overflow guards
 - ops where the cache is invalidated
+- ops why the fallback exists
