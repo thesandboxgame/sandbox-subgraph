@@ -11,3 +11,4 @@
 - record the overflow guards
 - ops where the cache is invalidated
 - ops why the fallback exists
+- record how restarts are handled
