@@ -12,3 +12,4 @@
 - note the digest rule
 - explain the period boundaries
 - note the idempotency key
+- record the limit derivation
