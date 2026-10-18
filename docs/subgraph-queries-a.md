@@ -16,3 +16,4 @@
 - explain the cost step
 - explain the limit derivation
 - pin the refund path
+- pin where the cache is invalidated
