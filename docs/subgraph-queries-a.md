@@ -13,3 +13,4 @@
 - ops why the fallback exists
 - record how restarts are handled
 - ops what the retry budget covers
+- explain the cost step
