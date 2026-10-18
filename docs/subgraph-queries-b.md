@@ -15,3 +15,4 @@
 - record the limit derivation
 - docs where the cache is invalidated
 - note the refund path
+- docs the period boundaries
