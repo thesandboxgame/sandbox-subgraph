@@ -14,3 +14,4 @@
 - note the idempotency key
 - record the limit derivation
 - docs where the cache is invalidated
+- note the refund path
