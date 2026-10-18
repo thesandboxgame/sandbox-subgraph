@@ -14,3 +14,4 @@
 - record how restarts are handled
 - ops what the retry budget covers
 - explain the cost step
+- explain the limit derivation
