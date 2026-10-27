@@ -17,3 +17,4 @@
 - note the refund path
 - docs the period boundaries
 - docs the overflow guards
+- explain what the retry budget covers
