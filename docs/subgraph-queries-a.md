@@ -18,3 +18,4 @@
 - pin the refund path
 - pin where the cache is invalidated
 - pin what the retry budget covers
+- explain the timeout ladder
