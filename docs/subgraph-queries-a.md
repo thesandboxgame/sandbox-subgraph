@@ -19,3 +19,4 @@
 - pin where the cache is invalidated
 - pin what the retry budget covers
 - explain the timeout ladder
+- docs how restarts are handled
