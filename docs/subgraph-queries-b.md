@@ -20,3 +20,4 @@
 - explain what the retry budget covers
 - pin the midpoint rule
 - note the overflow guards
+- docs the tie break rule
