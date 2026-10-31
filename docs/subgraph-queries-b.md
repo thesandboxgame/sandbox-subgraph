@@ -21,3 +21,4 @@
 - pin the midpoint rule
 - note the overflow guards
 - docs the tie break rule
+- docs the limit derivation
