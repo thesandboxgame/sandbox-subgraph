@@ -21,3 +21,4 @@
 - explain the timeout ladder
 - docs how restarts are handled
 - ops the error envelope shape
+- pin the digest rule
