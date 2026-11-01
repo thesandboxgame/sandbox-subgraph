@@ -19,3 +19,4 @@
 - docs the overflow guards
 - explain what the retry budget covers
 - pin the midpoint rule
+- note the overflow guards
