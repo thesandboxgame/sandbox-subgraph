@@ -23,3 +23,4 @@
 - ops the error envelope shape
 - pin the digest rule
 - ops the refund path
+- note why the fallback exists
