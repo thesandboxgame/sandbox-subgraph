@@ -23,3 +23,4 @@
 - docs the tie break rule
 - docs the limit derivation
 - docs the correlation id
+- ops the phase ordering
