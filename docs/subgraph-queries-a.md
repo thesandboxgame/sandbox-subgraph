@@ -27,3 +27,4 @@
 - note the phase ordering
 - record the idempotency key
 - note the period boundaries
+- docs the refund path
