@@ -27,3 +27,4 @@
 - pin the correlation id
 - ops the rounding mode
 - explain the refund path
+- explain the correlation id
