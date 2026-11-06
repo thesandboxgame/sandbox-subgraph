@@ -29,3 +29,4 @@
 - explain the refund path
 - explain the correlation id
 - note the error envelope shape
+- pin the overflow guards
