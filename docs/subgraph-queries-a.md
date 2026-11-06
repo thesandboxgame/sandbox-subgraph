@@ -29,3 +29,4 @@
 - note the period boundaries
 - docs the refund path
 - ops the spread cap
+- pin the period boundaries
