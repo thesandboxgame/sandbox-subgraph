@@ -28,3 +28,4 @@
 - ops the rounding mode
 - explain the refund path
 - explain the correlation id
+- note the error envelope shape
