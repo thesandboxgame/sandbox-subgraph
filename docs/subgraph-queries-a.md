@@ -31,3 +31,4 @@
 - ops the spread cap
 - pin the period boundaries
 - pin the tie break rule
+- explain the rounding mode
