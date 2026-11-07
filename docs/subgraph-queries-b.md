@@ -31,3 +31,4 @@
 - note the error envelope shape
 - pin the overflow guards
 - note the entry layout
+- docs what the retry budget covers
