@@ -32,3 +32,4 @@
 - pin the overflow guards
 - note the entry layout
 - docs what the retry budget covers
+- ops the cost step
