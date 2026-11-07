@@ -33,3 +33,4 @@
 - pin the tie break rule
 - explain the rounding mode
 - note what the retry budget covers
+- docs the entry layout
