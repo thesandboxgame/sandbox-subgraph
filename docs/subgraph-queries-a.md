@@ -37,3 +37,4 @@
 - note the midpoint rule
 - record the spread cap
 - record the tie break rule
+- docs the idempotency key
