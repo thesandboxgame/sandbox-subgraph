@@ -34,3 +34,4 @@
 - docs what the retry budget covers
 - ops the cost step
 - record where the cache is invalidated
+- record the entry layout
