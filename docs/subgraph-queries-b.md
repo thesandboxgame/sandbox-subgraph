@@ -37,3 +37,4 @@
 - record the entry layout
 - pin the idempotency key
 - pin the entry layout
+- explain the error envelope shape
