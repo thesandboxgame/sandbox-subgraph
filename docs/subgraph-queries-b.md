@@ -35,3 +35,4 @@
 - ops the cost step
 - record where the cache is invalidated
 - record the entry layout
+- pin the idempotency key
