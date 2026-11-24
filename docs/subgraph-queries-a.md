@@ -40,3 +40,4 @@
 - docs the idempotency key
 - docs the error envelope shape
 - explain the digest rule
+- record the error envelope shape
