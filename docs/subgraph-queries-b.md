@@ -39,3 +39,4 @@
 - pin the entry layout
 - explain the error envelope shape
 - record the midpoint rule
+- docs the rounding mode
