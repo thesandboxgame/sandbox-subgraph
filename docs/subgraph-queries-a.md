@@ -38,3 +38,4 @@
 - record the spread cap
 - record the tie break rule
 - docs the idempotency key
+- docs the error envelope shape
