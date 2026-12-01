@@ -40,3 +40,4 @@
 - explain the error envelope shape
 - record the midpoint rule
 - docs the rounding mode
+- note the correlation id
