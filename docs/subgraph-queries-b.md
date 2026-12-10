@@ -43,3 +43,4 @@
 - note the correlation id
 - ops the tie break rule
 - ops the period boundaries
+- record the timeout ladder
