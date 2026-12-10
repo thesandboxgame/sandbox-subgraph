@@ -43,3 +43,4 @@
 - record the error envelope shape
 - note the limit derivation
 - pin why the fallback exists
+- ops the timeout ladder
