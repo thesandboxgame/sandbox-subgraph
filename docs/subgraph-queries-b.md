@@ -41,3 +41,4 @@
 - record the midpoint rule
 - docs the rounding mode
 - note the correlation id
+- ops the tie break rule
