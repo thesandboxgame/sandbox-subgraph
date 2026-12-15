@@ -1,0 +1,47 @@
+# docs: pin the subgraph query shapes notes
+- record the refund path
+- ops the correlation id
+- note the cost step
+- explain the phase ordering
+- note how restarts are handled
+- explain the idempotency key
+- note where the cache is invalidated
+- record the phase ordering
+- pin the limit derivation
+- record what the retry budget covers
+- note the digest rule
+- explain the period boundaries
+- note the idempotency key
+- record the limit derivation
+- docs where the cache is invalidated
+- note the refund path
+- docs the period boundaries
+- docs the overflow guards
+- explain what the retry budget covers
+- pin the midpoint rule
+- note the overflow guards
+- docs the tie break rule
+- docs the limit derivation
+- docs the correlation id
+- ops the phase ordering
+- pin the correlation id
+- ops the rounding mode
+- explain the refund path
+- explain the correlation id
+- note the error envelope shape
+- pin the overflow guards
+- note the entry layout
+- docs what the retry budget covers
+- ops the cost step
+- record where the cache is invalidated
+- record the entry layout
+- pin the idempotency key
+- pin the entry layout
+- explain the error envelope shape
+- record the midpoint rule
+- docs the rounding mode
+- note the correlation id
+- ops the tie break rule
+- ops the period boundaries
+- record the timeout ladder
+- ops the entry layout

@@ -1,0 +1,47 @@
+# docs: pin the subgraph query shapes
+- pin the spread cap
+- note the tie break rule
+- explain why the fallback exists
+- pin the error envelope shape
+- docs the cost step
+- explain the entry layout
+- explain the midpoint rule
+- ops the digest rule
+- record why the fallback exists
+- record the overflow guards
+- ops where the cache is invalidated
+- ops why the fallback exists
+- record how restarts are handled
+- ops what the retry budget covers
+- explain the cost step
+- explain the limit derivation
+- pin the refund path
+- pin where the cache is invalidated
+- pin what the retry budget covers
+- explain the timeout ladder
+- docs how restarts are handled
+- ops the error envelope shape
+- pin the digest rule
+- ops the refund path
+- note why the fallback exists
+- note the phase ordering
+- record the idempotency key
+- note the period boundaries
+- docs the refund path
+- ops the spread cap
+- pin the period boundaries
+- pin the tie break rule
+- explain the rounding mode
+- note what the retry budget covers
+- docs the entry layout
+- note the midpoint rule
+- record the spread cap
+- record the tie break rule
+- docs the idempotency key
+- docs the error envelope shape
+- explain the digest rule
+- record the error envelope shape
+- note the limit derivation
+- pin why the fallback exists
+- ops the timeout ladder
+- ops how restarts are handled
